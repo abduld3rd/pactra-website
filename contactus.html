@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Pactra</title>
+     <!---link font awesome------>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-----bootstraap icon------>
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!---link google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Firjar:wght@100..800&display=swap" rel="stylesheet">
+</head>
+<body>
+     <nav class="navbar">
+            <a href="index.html" class="nav-logo">
+                <h2 class="logo-text">Pactra</h2>
+            </a>
+            <!---navbar------->
+            <ul class="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li class="nav-item">
+                    <a href="index.html#platform" class="nav-link">Platform</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#solutions" class="nav-link">Solutions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+
+            <div class="nav-action">
+                <a href="" class="create-link">Get Started
+                    <span>↗</span>
+                </a>
+            </div>
+
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-header">
+                    <span class="section-header">Get In Touch</span>
+
+                    <h2>lets start a conversation </h2>
+
+                    <p>Have a question, need assistance? we'd love to hear from you</p>
+                </div>
+
+
+                <div class="contact-wrapper">
+
+                    <!-----left side------->
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+
+                        <p>reach out to us and our team would get back to you as soon as possible</p>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <a href="mailto:contact@pactra.com">contact@pactra.com</a>
+                            </div>   
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="bi bi-headset"></i>
+                            </div>
+                            <div>
+                                <h4>Support</h4>
+                                <p>We're here to help with your enquiries.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="bi bi-globe"></i>
+                            </div>
+                            <div>
+                                <h4>Website</h4>
+                                <a href="https://pactra.app">www.pactra.app</a>
+                            </div>
+                        </div>
+                        <div class="contact-socials">
+                            <a href="" aria-label="instagram" id="instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+
+                            <a href="" aria-label="X" id="twitter">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+
+                            <a href="" aria-label="facebook" id="facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!----right side------>
+                    <div class="contact-form-container">
+                        <h3>Send us a message</h3>
+                        <p>Fill out the form below and we would be in touch.</p>
+
+                        <form action="" class="contact-form" method="post">
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="contact-name">Full Name</label>
+                                    <input type="text" name="name" id="contact-name" placeholder="Your full name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact-email">Email Address</label>
+                                    <input type="email" name="email" placeholder="you@example.com" id="contact-email" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact-subject">Subject</label>
+                                    <textarea name="Subject" id="contact-subject" required></textarea>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="Contact-message"> Your Message</label>
+                                    <textarea name="message" id="contact-message" rows="5" placeholder="Please tell us how we can help you"></textarea>
+                                </div>
+                                <button class="contact-submit" type="submit">
+                                    Send Message
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="contact-footer">
+            <div class="container">
+                <p>© 2026 Pactra. All rights reserved.</p>
+                <a href="/index.html">Back to Homepage</a>
+            </div>
+        </footer>
+
+        <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
